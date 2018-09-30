@@ -1,7 +1,7 @@
 # CSVFileReader & CSVFileWriter
 
 CSV (**C**omma **S**eparated **V**alues) is a very widespread file format. The content of such files can be easily represented with DataFrames. If you don't know what a DataFrame is, read [this](https://github.com/kilo52/claymore/wiki/DataFrames) first.
-To make working with CSV-files easy, the *io-package* provides the CSVFileReader and CSVFileWriter classes.
+To make working with CSV-files easy, the *io-package* provides the *CSVFileReader* and *CSVFileWriter* classes.
 
 ## Reading CSV-files
 
