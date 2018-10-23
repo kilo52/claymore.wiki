@@ -66,7 +66,7 @@ As you can see, all *\*Column* constructors can take an array of their correspon
 
 ### Using Null Values
 
-If you ever require your DataFrame to hold *null* values, you can simply change the used implementation to a *NullableDataFrame*. If you constructed your DataFrame manually, you must also change the concrete implementation of all columns used. For example, image you create a DefaultDataFrame like this:
+If you ever require your DataFrame to hold *null* values, you can simply change the used implementation to a *NullableDataFrame*. If you constructed your DataFrame manually, you must also change the concrete implementation of all columns used. For example, imagine you create a DefaultDataFrame like this:
 ```
 int[] ints = new int[]{21, 22, 23};
 float[] floats = new float[]{57.6f, 58.9f, 59.42f};
@@ -113,7 +113,7 @@ int[] indices = df.indexOfAll("email", "^[\\w.]+@gmail\\.com$");
 
 Additionally, there is the option to get a sub-DataFrame that holds all columns of the original but only those rows which have the specified search term in the specified column. For example, the following code will return a sub-DataFrame holding all rows that have an e-mail address ending with "*@gmail.com*" in the "*email*" column:
 ```
-DataFrame gmail = df.findAll("email", "^[\\w.]+@gmail\\.com$");
+DataFrame gmail = df.filter("email", "^[\\w.]+@gmail\\.com$");
 ```
 
 ### Minimum, Maximum and Average
